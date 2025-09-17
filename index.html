@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>IBKTech Portfolio</title>
+<style>
+  :root{
+    --bg:#0b0f14;
+    --muted:#9aa6b2;
+    --accent1:#6EE7B7;
+    --accent2:#7C8CFF;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  }
+
+  body{
+    margin:0;
+    background:
+      radial-gradient(1000px 600px at 10% 10%, rgba(124,140,255,0.06), transparent 8%),
+      radial-gradient(800px 400px at 90% 90%, rgba(110,231,183,0.04), transparent 6%),
+      var(--bg);
+    color:#e6eef6;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    min-height:100vh;
+    padding:40px;
+  }
+
+  .hero{
+    max-width:900px;
+    text-align:center;
+    padding:40px;
+    border-radius:16px;
+    background:rgba(255,255,255,0.03);
+    backdrop-filter: blur(8px);
+    box-shadow:0 6px 20px rgba(0,0,0,0.6);
+    animation:fadeUp 1s ease forwards;
+    opacity:0;
+  }
+
+  h1{
+    font-size:36px;
+    margin:0 0 16px;
+    background:linear-gradient(90deg,var(--accent2),var(--accent1));
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+  }
+
+  p{
+    font-size:16px;
+    color:var(--muted);
+    margin:0 0 24px;
+  }
+
+  .btn{
+    display:inline-block;
+    padding:12px 20px;
+    border-radius:10px;
+    font-weight:600;
+    text-decoration:none;
+    margin:0 8px;
+    background:linear-gradient(90deg,var(--accent2),var(--accent1));
+    color:#03111a;
+    transition:transform .2s, box-shadow .2s;
+  }
+  .btn:hover{
+    transform:translateY(-4px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.5);
+  }
+
+  @keyframes fadeUp{
+    from{transform:translateY(40px);opacity:0;}
+    to{transform:translateY(0);opacity:1;}
+  }
+</style>
+</head>
+<body>
+  <section class="hero">
+    <h1>Ibironke Kehinde Samson</h1>
+    <p>Full-stack Creative Designer — UI/UX, Websites, Landing Pages, Branding</p>
+    <a href="mailto:your@email.com" class="btn">Hire Me</a>
+    <a href="https://ibktech.my.canva.site/ibtechi" class="btn">View Portfolio</a>
+  </section>
+</body>
+</html>
